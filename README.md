@@ -3,7 +3,9 @@
 Élève ingénieur à l'IG2I (Centrale Lille), en informatique et génie industriel.
 
 > **Je recherche un stage technicien de 12 semaines à partir du 19 avril 2027**, dans le Pas-de-Calais de préférence.
+> 
 > Domaines : informatique industrielle, automatisme, robotique, développement.
+>
 > Contact : [clement.demandre@outlook.fr](mailto:clement.demandre@outlook.fr)
 
 ## Projets
