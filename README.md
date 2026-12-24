@@ -27,7 +27,7 @@ Journal de films et de séries, développé en binôme. J'ai conçu la base de d
 |---|---|
 | Web | HTML, CSS, JavaScript, PHP (architecture MVC) |
 | Bases de données | SQL, MySQL, MariaDB |
-| Programmation | C |
+| Programmation | C, Java, Python |
 
 ---
 
